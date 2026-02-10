@@ -20,8 +20,8 @@ class Talker(Node):
         self.counter += 1
 
 
-def main(args=None):
-    rclpy.init(args=args)
+def main(args = None):
+    rclpy.init(args = args)
 
     talker = Talker()
     rclpy.spin(talker)
